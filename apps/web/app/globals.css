@@ -1,0 +1,92 @@
+@import 'tailwindcss';
+
+@font-face {
+  font-family: Anton;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('./fonts/Anton.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: Inter;
+  font-style: normal;
+  font-weight: 400 500 600 700;
+  font-display: swap;
+  src: url('./fonts/Inter.woff2') format('woff2');
+}
+
+@theme {
+  /* Font Family */
+  --font-Anton: 'Anton';
+  --font-Inter: 'Inter';
+
+  /* Colors */
+  --color-maroon: #5a0000;
+  --color-red: #ad1f23;
+  --color-yellow: #f9c000;
+  --color-blue: #6e86c4;
+  --color-black: #000000;
+  --color-white: #ffffff;
+  --color-mute: #00000099;
+  --color-border: #8787876e;
+
+  /* Breakpoints */
+  --breakpoint-xs: 30rem;
+}
+
+html,
+body {
+  max-width: 100vw;
+  overflow-x: hidden;
+  padding: 0;
+  margin: 0;
+  color: var(--foreground);
+  background: var(--background);
+  font-family: var(--font-Inter);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-Anton);
+}
+
+.divider-text {
+  position: relative;
+  text-align: center;
+  width: 100%;
+}
+
+.divider-text:after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0px;
+  width: 100%;
+  height: 1px;
+  background: var(--color-border);
+}
+
+.divider-text p {
+  position: relative;
+  display: inline-block;
+  padding: 0px 10px;
+  background: var(--color-white);
+  z-index: 1;
+}
